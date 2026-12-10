@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mantragt.github.io/shbetvip-official/sitemap.xml
